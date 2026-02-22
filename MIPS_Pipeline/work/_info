@@ -1,0 +1,441 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/HP/Downloads
+vALU
+Z0 !s110 1767394726
+!i10b 1
+!s100 ;_i6iUEM=cWjX6dDSQnPN0
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I:M_c=Xbo];U:80=H;lgdD1
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dE:/MIPS_Pipeline
+w1764627836
+8ALU.v
+FALU.v
+!i122 378
+L0 1 46
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1767394726.000000
+!s107 Write_Back_Stage.v|Reg_File.v|Memory_Stage.v|Main_Decoder.v|MIPS_TOP.v|MIPS_TB.v|Instruction_Memory.v|Featch_Stage.v|Execute_Stage.v|Decode_Stage.v|Data_Memory.v|Controller.v|ALU_Decoder.v|ALU.v|
+Z6 !s90 -reportprogress|300|ALU.v|ALU_Decoder.v|Controller.v|Data_Memory.v|Decode_Stage.v|Execute_Stage.v|Featch_Stage.v|Instruction_Memory.v|MIPS_TB.v|MIPS_TOP.v|Main_Decoder.v|Memory_Stage.v|Reg_File.v|Write_Back_Stage.v|
+!i113 1
+Z7 tCvgOpt 0
+n@a@l@u
+vALU_Decoder
+R0
+!i10b 1
+!s100 CSGDU@k7QY38imfV;aXKJ0
+R1
+IiT<=R?iaCz4d87]hElZl>0
+R2
+R3
+w1764965534
+8ALU_Decoder.v
+FALU_Decoder.v
+!i122 378
+L0 1 29
+R4
+r1
+!s85 0
+31
+R5
+Z8 !s107 Write_Back_Stage.v|Reg_File.v|Memory_Stage.v|Main_Decoder.v|MIPS_TOP.v|MIPS_TB.v|Instruction_Memory.v|Featch_Stage.v|Execute_Stage.v|Decode_Stage.v|Data_Memory.v|Controller.v|ALU_Decoder.v|ALU.v|
+R6
+!i113 1
+R7
+n@a@l@u_@decoder
+XALU_sv_unit
+Z9 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+Z10 DXx4 work 12 ALU_WIDTH_OP 0 22 <7OBMHlYTN@[0_i[SzMCc1
+Z11 !s110 1766235269
+VW34ZoP5Y9RNiVI8EJK3O13
+r1
+!s85 0
+!i10b 1
+!s100 n8=g:c:DSoOBzz9CX5CQA0
+IW34ZoP5Y9RNiVI8EJK3O13
+!i103 1
+S1
+R3
+w1766234489
+8E:/System_Verilog_Labs/Lab_1/ALU.sv
+FE:/System_Verilog_Labs/Lab_1/ALU.sv
+!i122 183
+L0 2 0
+R4
+31
+Z12 !s108 1766235269.000000
+!s107 E:/System_Verilog_Labs/Lab_1/ALU.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|E:/System_Verilog_Labs/Lab_1/ALU.sv|
+!i113 1
+Z13 o-work work -sv
+R7
+n@a@l@u_sv_unit
+vALU_TB
+R9
+R10
+DXx4 work 14 ALU_TB_sv_unit 0 22 2?zSfKg=eO9z=dfC>MKaY1
+R11
+R2
+r1
+!s85 0
+!i10b 1
+!s100 2EcP0_zPac]N@BN7aY^j>0
+I8N=>:h<i=CePDzjUalzK?0
+!s105 ALU_TB_sv_unit
+S1
+R3
+Z14 w1766235264
+Z15 8E:/System_Verilog_Labs/Lab_1/ALU_TB.sv
+Z16 FE:/System_Verilog_Labs/Lab_1/ALU_TB.sv
+!i122 185
+L0 5 65
+R4
+31
+R12
+Z17 !s107 E:/System_Verilog_Labs/Lab_1/ALU_TB.sv|
+Z18 !s90 -reportprogress|300|-work|work|-sv|-stats=none|E:/System_Verilog_Labs/Lab_1/ALU_TB.sv|
+!i113 1
+R13
+R7
+n@a@l@u_@t@b
+XALU_TB_sv_unit
+R9
+R10
+R11
+V2?zSfKg=eO9z=dfC>MKaY1
+r1
+!s85 0
+!i10b 1
+!s100 mmOhBTZ]6XiDQY0@R1LNf1
+I2?zSfKg=eO9z=dfC>MKaY1
+!i103 1
+S1
+R3
+R14
+R15
+R16
+!i122 185
+L0 3 0
+R4
+31
+R12
+R17
+R18
+!i113 1
+R13
+R7
+n@a@l@u_@t@b_sv_unit
+XALU_WIDTH_OP
+R9
+R11
+!i10b 1
+!s100 c1nPRzfVF>92S58La;0S60
+R1
+I<7OBMHlYTN@[0_i[SzMCc1
+V<7OBMHlYTN@[0_i[SzMCc1
+S1
+R3
+w1766234631
+8E:/System_Verilog_Labs/Lab_1/ALU_Package.sv
+FE:/System_Verilog_Labs/Lab_1/ALU_Package.sv
+!i122 184
+L0 1 0
+R4
+r1
+!s85 0
+31
+R12
+!s107 E:/System_Verilog_Labs/Lab_1/ALU_Package.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|E:/System_Verilog_Labs/Lab_1/ALU_Package.sv|
+!i113 1
+R13
+R7
+n@a@l@u_@w@i@d@t@h_@o@p
+vController
+R0
+!i10b 1
+!s100 mneYL3bWZ4B^fZ:YVIh]H0
+R1
+I@<gY8Xo`nd<9W<[Cff?h?1
+R2
+R3
+w1765917928
+8Controller.v
+FController.v
+!i122 378
+L0 1 48
+R4
+r1
+!s85 0
+31
+R5
+R8
+R6
+!i113 1
+R7
+n@controller
+vData_Memory
+R0
+!i10b 1
+!s100 EB^X@WojozTmkD7O[7ez]2
+R1
+IINP1=LX_I6_[Bb0TQ@HK`3
+R2
+R3
+w1764627232
+8Data_Memory.v
+FData_Memory.v
+!i122 378
+L0 1 34
+R4
+r1
+!s85 0
+31
+R5
+R8
+R6
+!i113 1
+R7
+n@data_@memory
+vDecode_Stage
+R0
+!i10b 1
+!s100 T52fkfQnR]KFXnLZ12F902
+R1
+ITcTzJ4:>5>OA8nS2fTLa73
+R2
+R3
+w1766597196
+8Decode_Stage.v
+FDecode_Stage.v
+!i122 378
+L0 1 110
+R4
+r1
+!s85 0
+31
+R5
+R8
+R6
+!i113 1
+R7
+n@decode_@stage
+vExecute_Stage
+R0
+!i10b 1
+!s100 7k>_U_AJ`LiknC>mE3a`31
+R1
+I^Y3]k<VGO0ad2MedizM3W0
+R2
+R3
+w1765919266
+8Execute_Stage.v
+FExecute_Stage.v
+!i122 378
+L0 1 185
+R4
+r1
+!s85 0
+31
+R5
+R8
+R6
+!i113 1
+R7
+n@execute_@stage
+vFeatch_Stage
+R0
+!i10b 1
+!s100 W7N4bX>ARA:N<YLKBlQoY1
+R1
+I1jVZIj]CooJmZN^Gfo3W=3
+R2
+R3
+w1766594244
+8Featch_Stage.v
+FFeatch_Stage.v
+!i122 378
+L0 1 44
+R4
+r1
+!s85 0
+31
+R5
+R8
+R6
+!i113 1
+R7
+n@featch_@stage
+vInstruction_Memory
+R0
+!i10b 1
+!s100 27h<?50RBYNR424e8]Jld3
+R1
+I[:F0nXJe=cEdh;eEX0`_m0
+R2
+R3
+w1764618678
+8Instruction_Memory.v
+FInstruction_Memory.v
+!i122 378
+L0 1 13
+R4
+r1
+!s85 0
+31
+R5
+R8
+R6
+!i113 1
+R7
+n@instruction_@memory
+vMain_Decoder
+R0
+!i10b 1
+!s100 b1a0?Sm@mILcYLfgJ2kOL2
+R1
+ID45M7J@4Z<W]PIecb>aS31
+R2
+R3
+w1764607390
+8Main_Decoder.v
+FMain_Decoder.v
+!i122 378
+L0 1 117
+R4
+r1
+!s85 0
+31
+R5
+R8
+R6
+!i113 1
+R7
+n@main_@decoder
+vMemory_Stage
+R0
+!i10b 1
+!s100 WdHBDVKC6[cX2XP?ZXeWj3
+R1
+ILG?3S6<cg69mB;2e2YGez0
+R2
+R3
+w1766600302
+8Memory_Stage.v
+FMemory_Stage.v
+!i122 378
+L0 1 83
+R4
+r1
+!s85 0
+31
+R5
+R8
+R6
+!i113 1
+R7
+n@memory_@stage
+vMIPS_TB
+R0
+!i10b 1
+!s100 NHzcW4I<R5_WH4N^TdMnU2
+R1
+I:_=?bDoV;6bi2?hFhOP5]3
+R2
+R3
+w1766600604
+8MIPS_TB.v
+FMIPS_TB.v
+!i122 378
+L0 3 43
+R4
+r1
+!s85 0
+31
+R5
+R8
+R6
+!i113 1
+R7
+n@m@i@p@s_@t@b
+vMIPS_TOP
+R0
+!i10b 1
+!s100 MG8_6WjUDhT?ncSmCCIYf1
+R1
+Ik@mzE@7LchE@V3F5amcUQ3
+R2
+R3
+w1766599432
+8MIPS_TOP.v
+FMIPS_TOP.v
+!i122 378
+L0 1 154
+R4
+r1
+!s85 0
+31
+R5
+R8
+R6
+!i113 1
+R7
+n@m@i@p@s_@t@o@p
+vReg_File
+R0
+!i10b 1
+!s100 H>ohN2kGc74Nl=M<Pd;>a3
+R1
+I6g^ZgkjhGDN0WTka3glA53
+R2
+R3
+w1766573140
+8Reg_File.v
+FReg_File.v
+!i122 378
+L0 1 26
+R4
+r1
+!s85 0
+31
+R5
+R8
+R6
+!i113 1
+R7
+n@reg_@file
+vWrite_Back_Stage
+R0
+!i10b 1
+!s100 :o@MU[VDHQn@A6ifz[K563
+R1
+I^RbbjVDhznU5Mm;FET?^d2
+R2
+R3
+w1765922572
+8Write_Back_Stage.v
+FWrite_Back_Stage.v
+!i122 378
+L0 1 28
+R4
+r1
+!s85 0
+31
+R5
+R8
+R6
+!i113 1
+R7
+n@write_@back_@stage

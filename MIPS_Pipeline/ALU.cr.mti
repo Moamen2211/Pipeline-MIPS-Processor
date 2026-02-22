@@ -1,0 +1,26 @@
+E:/System_Verilog_Labs/Lab_1/ALU_Package.sv {1 {vlog -work work -sv -stats=none E:/System_Verilog_Labs/Lab_1/ALU_Package.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling package ALU_WIDTH_OP
+
+Top level modules:
+	--none--
+
+} {} {}} E:/System_Verilog_Labs/Lab_1/ALU.sv {1 {vlog -work work -sv -stats=none E:/System_Verilog_Labs/Lab_1/ALU.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling package ALU_sv_unit
+-- Importing package ALU_WIDTH_OP
+-- Compiling module ALU
+
+Top level modules:
+	ALU
+
+} {} {}} E:/System_Verilog_Labs/Lab_1/ALU_TB.sv {1 {vlog -work work -sv -stats=none E:/System_Verilog_Labs/Lab_1/ALU_TB.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling package ALU_TB_sv_unit
+-- Importing package ALU_WIDTH_OP
+-- Compiling module ALU_TB
+
+Top level modules:
+	ALU_TB
+
+} {} {}}

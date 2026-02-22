@@ -1,0 +1,18 @@
+200b000c // addi $11, $0, 12   - Set loop counter ($t3) to 12
+8c0f0000 // lw   $15, 0($0)     - Load initial value from address 0 to $t7
+00004020 // add  $8, $0, $0     - Initialize $t0 (first Fibonacci number) to 0
+20090001 // addi $9, $0, 1      - Initialize $t1 (second Fibonacci number) to 1
+00000000 // nop                 - Pipeline delay slot
+00000000 // nop                 - Pipeline delay slot
+11600009 // beq  $11, $0, 9     - If counter == 0, jump 9 instructions forward to exit
+00000000 // nop                 - Branch delay slot
+01285020 // add  $10, $9, $8    - Calculate next number: $t2 = $t1 + $t0
+00094020 // add  $8, $0, $9     - Shift value: $t0 = $t1
+00000000 // nop                 - Pipeline delay slot
+00000000 // nop                 - Pipeline delay slot
+000a4820 // add  $9, $0, $10    - Update next value: $t1 = $t2
+216bffff // addi $11, $11, -1   - Decrement loop counter
+08100004 // j    0x00000010     - Jump back to the start of the loop
+00000000 // nop                 - Jump delay slot
+00000000 // nop                 - Jump delay slot
+ac080004 // sw   $8, 4($0)      - Store final result to memory address 4

@@ -1,0 +1,166 @@
+module MIPS_TOP
+(
+    input wire         CLK, 
+    input wire         RST,
+    input wire [1:0]   Forward_AE,
+    input wire [1:0]   Forward_BE
+);
+
+///////////// Internal Signals /////////
+wire        PCSrcM     ;
+wire [31:0] PCBranchM  ;
+wire [31:0] PCPlus4D   ;
+wire [31:0] InstrD     ;
+wire [4:0 ] Write_Reg_W;
+wire        Reg_Write_W;
+
+wire         Reg_Write_E ;
+wire         Reg_Dst_E   ;
+wire         Alu_Src_E   ;
+wire         Mem_To_Reg_E;
+wire [2:0]   ALU_Cont_E  ;
+wire         Jump_E      ;
+wire         Branch_E    ;
+wire         Mem_Write_E ;
+
+wire [31:0] SignlmmE;
+wire [31:0] PCPlus4E;
+wire [4:0]  RsE     ;
+wire [4:0]  RtE     ;
+wire [4:0]  RdE     ;
+wire [31:0] Rd_1_E ;
+wire [31:0] Rd_2_E  ;
+
+wire [4:0]  WriteReg_M  ;
+wire [31:0] ALU_Out_M   ;
+wire         ZeroM       ;
+wire         Reg_Write_M ;
+wire         Mem_To_Reg_M;
+wire         Mem_Write_M ;
+wire         Branch_M    ;
+wire         Jump_M      ;
+wire [31:0] Write_Data_M;
+
+wire         Mem_To_Reg_W;
+wire [31:0] Read_Data_W ;
+wire [31:0] ALU_Out_W   ;
+wire         Jump_W      ;
+
+
+wire [31:0] Result_WB;
+wire        Reg_Write_WB;
+wire        Jump_WB;
+
+
+
+//  Instantiations 
+
+Featch_Stage Featch
+(
+    .CLK      (CLK),
+    .RST      (RST),
+    .PCSrcM   (PCSrcM),
+    .PCBranchM(PCBranchM),
+    .PCPlus4D (PCPlus4D),
+    .InstrD   (InstrD)
+);
+
+Decode_Stage Decode
+(
+    .CLK          (CLK),        
+    .RST          (RST),
+    .InstrD       (InstrD),
+    .Write_Reg_W  (Write_Reg_W),
+    .Result_W     (Result_WB),
+    .PCPlus4D     (PCPlus4D),
+    .Reg_Write_W  (Reg_Write_W),
+	
+    .Reg_Write_E  (Reg_Write_E), 
+    .Reg_Dst_E    (Reg_Dst_E),   
+    .Alu_Src_E    (Alu_Src_E),  
+    .Mem_To_Reg_E (Mem_To_Reg_E),
+    .ALU_Cont_E   (ALU_Cont_E),
+    .Jump_E       (Jump_E), 
+    .Branch_E     (Branch_E), 
+    .Mem_Write_E  (Mem_Write_E),
+    .SignlmmE     (SignlmmE),
+    .PCPlus4E     (PCPlus4E),
+    .RsE          (RsE),
+    .RtE          (RtE),
+    .RdE          (RdE),
+    .Rd_1_E       (Rd_1_E),
+    .Rd_2_E       (Rd_2_E)
+);   
+
+Execute_Stage Execute
+( 
+    .CLK          (CLK),
+    .RST          (RST),
+    .Reg_Write_E  (Reg_Write_E), 
+    .Reg_Dst_E    (Reg_Dst_E),   
+    .Alu_Src_E    (Alu_Src_E),  
+    .Mem_To_Reg_E (Mem_To_Reg_E),
+    .ALU_Cont_E   (ALU_Cont_E),
+    .Jump_E       (Jump_E), 
+    .Branch_E     (Branch_E), 
+    .Mem_Write_E  (Mem_Write_E),
+    .SignlmmE     (SignlmmE),
+    .PCPlus4E     (PCPlus4E),
+    .RsE          (RsE),
+    .RtE          (RtE),
+    .RdE          (RdE),
+    .Rd_1_E       (Rd_1_E),
+    .Rd_2_E       (Rd_2_E),
+    .Result_W     (Result_WB),
+    .Forward_AE   (Forward_AE),
+    .Forward_BE   (Forward_BE),
+    .WriteReg_M   (WriteReg_M),
+    .ALU_Out_M    (ALU_Out_M),
+    .ZeroM        (ZeroM),
+    .Reg_Write_M  (Reg_Write_M), 
+    .Mem_To_Reg_M (Mem_To_Reg_M),
+    .Mem_Write_M  (Mem_Write_M),
+    .Branch_M     (Branch_M), 
+    .Jump_M       (Jump_M),
+    .PC_Branch_M  (PCBranchM),
+    .Write_Data_M (Write_Data_M)
+);
+
+Memory_Stage Memory
+(
+    .CLK          (CLK),
+    .RST          (RST),
+    .WriteReg_M   (WriteReg_M),
+    .ALU_Out_M    (ALU_Out_M),
+    .ZeroM        (ZeroM),
+    .Reg_Write_M  (Reg_Write_M), 
+    .Mem_To_Reg_M (Mem_To_Reg_M),
+    .Mem_Write_M  (Mem_Write_M),
+    .Branch_M     (Branch_M), 
+    .Jump_M       (Jump_M),
+    .Write_Data_M (Write_Data_M),
+    .Reg_Write_W  (Reg_Write_W), 
+    .PCSrcM       (PCSrcM), 
+    .Mem_To_Reg_W (Mem_To_Reg_W), 
+    .Read_Data_W  (Read_Data_W),
+    .ALU_Out_W    (ALU_Out_W),
+    .WriteReg_W   (Write_Reg_W),
+    .Jump_W       (Jump_W)
+);
+
+Write_Back_Stage Write_Back
+( 
+    .Read_Data_W  (Read_Data_W),
+    .ALU_Out_W    (ALU_Out_W),
+    .Reg_Write_W  (Reg_Write_W),
+    .Mem_To_Reg_W (Mem_To_Reg_W),
+    .WriteReg_W   (Write_Reg_W),
+    .Jump_W       (Jump_W),
+	
+    .Result_WB    (Result_WB),
+    .WriteReg_WB  (Write_Reg_W),
+    .Reg_Write_WB (Reg_Write_WB),
+    .Jump_WB      (Jump_WB)
+);
+ 
+endmodule
